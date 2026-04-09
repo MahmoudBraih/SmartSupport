@@ -1,0 +1,39 @@
+# ── Backend (Maven / Spring Boot) ─────────────────────────────────────────────
+backend/target/
+backend/.mvn/
+backend/*.jar
+backend/*.war
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.idea/
+backend/*.iml
+backend/mvnw
+backend/mvnw.cmd
+
+# ── Frontend (Node / Vite / React) ────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# ── Variables d'environnement & Secrets ───────────────────────────────────────
+*.env
+.env
+.env.local
+.env.production
+application-secret.properties
+application-prod.properties
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
